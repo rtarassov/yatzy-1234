@@ -3,6 +3,7 @@
 Nimi: Yatzy õhtu
 
 Koht: Tallinna Tehnikaülikool
+
 Saabumisjuhis: üritus toimub Tallinna Tehnikaülikooli peahoones aadressil Ehitajate tee 5.
 Lähim bussipeatus on Tehnikaülikool.
 Peauksest sisenedes järgi silte "Yatzy õhtu" ja palun saabu 10 minutit enne algust.
