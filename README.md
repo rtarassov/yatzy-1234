@@ -17,3 +17,5 @@ Infopakett aitab osalejatel üritusele tulla ja korraldajal ürituse ette valmis
 - [Ürituse info](docs/event.md)
 - [Programm](docs/program.md)
 - [Korralduse kontrollnimekiri](docs/checklist.md)
+
+Õppeprojekt: andmed on väljamõeldud.
