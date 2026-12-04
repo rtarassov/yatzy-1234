@@ -16,7 +16,7 @@ Infopakett aitab osalejatel üritusele tulla ja korraldajal ürituse ette valmis
 
 Koht: Tallinna Tehnikaülikool
 
-Osalejate piir: 20
+Osalejate piir: 28
 
 ## Dokumendid
 
