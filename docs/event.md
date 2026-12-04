@@ -12,4 +12,4 @@ Aeg: reede, 18. detsember 2026, kell 18.00–21.00
 
 Osalejate piir: 28
 
-Registreerimine: avatud
+Registreerimine: suletud
