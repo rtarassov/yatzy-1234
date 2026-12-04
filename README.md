@@ -5,6 +5,8 @@ Tunnus: yatzy-1234
 ## Sihtrühm
 
 IT-eriala esmakursuslased, kes soovivad kursusekaaslastega mänguõhtu käigus tuttavaks saada.
+See infopakett on mõeldud ürituse osalejatele, et nad teaksid, kuhu ja millal tulla,
+ning korraldajale, et ettevalmistus oleks kontrollitav.
 
 ## Projekti eesmärk
 
