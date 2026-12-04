@@ -2,7 +2,7 @@
 
 ## Kas pean Yatzy reegleid enne tundma?
 
-Ei pea, reegleid tutvustatakse.
+Ei pea. Õhtu algab reeglite tutvustuse ja proovimänguga, nii et saad kõik vajaliku kohapeal selgeks.
 
 ## Kas osalemine on tasuta?
 
