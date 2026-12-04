@@ -12,10 +12,19 @@ Selles repos on Yatzy õhtu infopakett.
 Siin on ürituse põhiandmed, programm ja korralduse kontrollnimekiri.
 Infopakett aitab osalejatel üritusele tulla ja korraldajal ürituse ette valmistada.
 
+## Põhiandmed
+
+Koht: Tallinna Tehnikaülikool
+
+Osalejate piir: 28
+
 ## Dokumendid
 
-- [Ürituse info](docs/event.md)
-- [Programm](docs/program.md)
-- [Korralduse kontrollnimekiri](docs/checklist.md)
+- [Ürituse info](docs/event.md) – nimi, koht, aeg, saabumisjuhis, osalejate piir ja registreerimise olek.
+- [Programm](docs/program.md) – õhtu tegevused koos kellaaegadega.
+- [Juhend osalejale](docs/guide.md) – saabumise ja lahkumise juhised.
+- [Varustus](docs/equipment.md) – üritusel vajalikud esemed.
+- [Korduma kippuvad küsimused](docs/faq.md) – vastused osalejate levinumatele küsimustele.
+- [Korralduse kontrollnimekiri](docs/checklist.md) – korraldaja ettevalmistustoimingud.
 
 Õppeprojekt: andmed on väljamõeldud.
