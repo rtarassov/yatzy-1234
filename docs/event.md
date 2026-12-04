@@ -10,6 +10,6 @@ Peauksest sisenedes järgi silte "Yatzy õhtu" ja palun saabu 10 minutit enne al
 
 Aeg: reede, 18. detsember 2026, kell 18.00–21.00
 
-Osalejate piir: 24
+Osalejate piir: 28
 
 Registreerimine: avatud
